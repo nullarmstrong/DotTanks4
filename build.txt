@@ -1,0 +1,2 @@
+scons platform=javascript generate_bindings=yes -j1 use_custom_api_file=yes custom_api_file=D:\Godot\Projects3\Tanks\DotTanks\api.json
+scons platform=javascript generate_bindings=yes -j1 use_custom_api_file=yes custom_api_file=/d/Godot/Projects3/Tanks/DotTanks/api.json

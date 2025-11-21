@@ -1,0 +1,19 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DotTanks4", "DotTanks4.csproj", "{417D8FDC-8195-4299-B354-B4829CDAF93A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+	Debug|Any CPU = Debug|Any CPU
+	ExportDebug|Any CPU = ExportDebug|Any CPU
+	ExportRelease|Any CPU = ExportRelease|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{417D8FDC-8195-4299-B354-B4829CDAF93A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{417D8FDC-8195-4299-B354-B4829CDAF93A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{417D8FDC-8195-4299-B354-B4829CDAF93A}.ExportDebug|Any CPU.ActiveCfg = ExportDebug|Any CPU
+		{417D8FDC-8195-4299-B354-B4829CDAF93A}.ExportDebug|Any CPU.Build.0 = ExportDebug|Any CPU
+		{417D8FDC-8195-4299-B354-B4829CDAF93A}.ExportRelease|Any CPU.ActiveCfg = ExportRelease|Any CPU
+		{417D8FDC-8195-4299-B354-B4829CDAF93A}.ExportRelease|Any CPU.Build.0 = ExportRelease|Any CPU
+	EndGlobalSection
+EndGlobal
